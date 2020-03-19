@@ -12,3 +12,8 @@ Update: Seems like it has to do with the cross_check parameter in the BF matcher
 - To be discussed with Roman the NMS bug in Harris.
 - AKAZE descriptor fails to run at the moment. Maybe needs AKAZE detector to start with.
 - SIFT requires non-free open_cv installation. (Re-built OpenCV with -DOPENCV_ENABLE_NONFREE=ON option).
+- Talk with Roman about: 
++ the option to limit the number of keypoints to 50.
++ default parameters for detectors and descriptors
++ AKAZE
++ the distribution of their neighborhood size in keypoint detectors?
