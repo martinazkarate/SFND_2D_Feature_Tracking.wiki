@@ -17,3 +17,6 @@ Update: Seems like it has to do with the cross_check parameter in the BF matcher
 + default parameters for detectors and descriptors
 + AKAZE
 + the distribution of their neighborhood size in keypoint detectors?
+
+22/03/2020:
+- Project is finished and passed. No missing ToDo in the list. The NMS bug in Harris was discussed and seems like there is a bug indeed.
